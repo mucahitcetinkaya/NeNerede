@@ -19,10 +19,16 @@ Kullanıcı yazılıma yeni değil, bu mimariye ve tasarım desenlerine yeni. Am
 - backend1 (kimlik, JWT, refresh token, roller): bitti, 37 test.
 - backend2 (esnaf dükkan yönetimi, sahiplik, slug, çalışma saatleri): bitti, 61 test, 49 smoke kontrolü. Güncel.
 - `backend0/DEBUG0.md` hazır (D0-D8). Kullanıcı henüz D0'a başlamadı.
-- Öğrenme belgeleri: `docs/05-OGRENME-REHBERI.md`, `06-PROGRAM-CS-TURU.md`, `07-VERITABANI-NASIL-OLUSUR.md`.
+- Öğrenme belgeleri: `docs/05-OGRENME-REHBERI.md`, `06-PROGRAM-CS-TURU.md`, `07-VERITABANI-NASIL-OLUSUR.md`, `08-TEMEL-KAVRAMLAR.md`.
+
+## Git ve çalışma ortamları
+- GitHub: `https://github.com/mucahitcetinkaya/NeNerede` (PRIVATE). İlk commit atıldı, `main` dalı. Git kullanıcı adı `mucahitcetinkaya`.
+- Bu bilgisayarda Windows başka bir GitHub hesabını (`MucahitCetinkayaMeyer`) hatırlıyor. Bu yüzden uzak adres kullanıcı adıyla yazıldı: `https://mucahitcetinkaya@github.com/mucahitcetinkaya/NeNerede.git`. Push/clone 403 verirse kullanıcı adının adreste olduğunu kontrol et.
+- Ofis ve ev: evde `git clone`, sonra her oturum başında `git pull`, sonunda `git add .` / `git commit` / `git push`. Claude sohbet geçmişi GitHub'a gitmez; devam notları bu dosyadadır. Evde yeni sohbette: "DEVAM-NOTLARI.md ve SURUMLER.md dosyalarını oku, NeNerede'ye devam edelim."
+- Kullanıcı Git'e yeni; komutları tek tek ve ne yaptığını açıklayarak ver.
 
 ## Sıradaki adımlar
-1. Kullanıcı "yaz" derse: "temel kavramlar + backend0 dosya haritası" belgesi (her kavram sade cümleyle; backend0'daki her dosya için tek satır) ve `DEBUG0.md` başına "Önce temel fikir" bölümü. Kullanıcının takıldığı kelimeler: interface/sözleşme, abstract, generic T, IRepository/IReadRepository/IAggregateRoot, Ardalis.Specification, sealed record, DI (`AddScoped`), DTO/Response, Service.
+1. Temel kavramlar belgesi YAZILDI: `docs/08-TEMEL-KAVRAMLAR.md` (restoran benzetmesi, HTTP/URL, interface/abstract/generic/DI/Specification/record, backend0 dosya haritası). `DEBUG0.md` başında ona yönlendirme var. Kullanıcıdan hangi kelimelerin hâlâ belirsiz kaldığını sor.
 2. Kullanıcı DEBUG0.md D0..D8'i Visual Studio'da yapar, takıldığı yeri sorar. Bitince `backend1/DEBUG1.md`, sonra backend2.
 3. İsteğe bağlı: `docs/08-MUSTERI-VE-KARAR-REHBERI.md` (müşteriden yapı alırken sorulacak sorular, teknoloji seçim kriterleri).
 4. Sonra backend3: Admin uçları (kategori ekle/düzenle/pasifleştir, il/ilçe ekle, dükkan askıya al), "yoksa ekle" seed'leri, Admin olmayana 403 testi; öğretici yazım tarzıyla. Sonra mobile0 (Expo + TypeScript; Node 26 uyumu kontrol edilecek), backend4 menü/fotoğraf.

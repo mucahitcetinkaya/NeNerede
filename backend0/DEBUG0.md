@@ -2,6 +2,8 @@
 
 Bu belge iki bölümden oluşur: **A) haritayı oku** (bu sürüm ne yapıyor, dosyalar nerede, istek nereden nereye gidiyor), **B) debug adımları** (Visual Studio'da sırayla). Önce A'yı oku, sonra B'ye geç. Takıldığın her yerde bana sor.
 
+**Önce şunu oku:** `docs/08-TEMEL-KAVRAMLAR.md`. Restoran benzetmesi (Api = garson, Application = aşçıbaşı, Domain = menü tanımı, Infrastructure = depocu), HTTP/URL kelimeleri, interface/abstract/generic/DI gibi kavramlar ve backend0'daki her dosyanın tek satırlık açıklaması orada. Takıldığın kelime olursa önce oraya bak.
+
 Yardımcı belgeler: `docs/05-OGRENME-REHBERI.md` (kavramlar), `docs/06-PROGRAM-CS-TURU.md` (Program.cs), `docs/07-VERITABANI-NASIL-OLUSUR.md` (veritabanı). Bu sürümdeki **bütün sınıf ve metotların üstünde artık Türkçe açıklama var**; debug sırasında bir metodun üstüne fareyle gelirsen Visual Studio açıklamayı gösterir.
 
 ---
