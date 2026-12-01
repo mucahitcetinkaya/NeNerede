@@ -1,0 +1,26 @@
+# Derleme çıktıları
+bin/
+obj/
+*.user
+*.suo
+
+# Visual Studio / editör
+.vs/
+.vscode/
+*.log
+
+# Gizli bilgiler: depoya ASLA girmesin
+secrets.json
+.env
+.env.*
+*.pfx
+*.key
+appsettings.*.local.json
+
+# Test sonuçları
+TestResults/
+
+# Mobil aşamada (Expo) gelecekler
+node_modules/
+.expo/
+dist/

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NeNerede.Domain/NeNerede.Domain.csproj" />
+    <Project Path="src/NeNerede.Application/NeNerede.Application.csproj" />
+    <Project Path="src/NeNerede.Infrastructure/NeNerede.Infrastructure.csproj" />
+    <Project Path="src/NeNerede.Api/NeNerede.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NeNerede.UnitTests/NeNerede.UnitTests.csproj" />
+  </Folder>
+</Solution>
